@@ -116,3 +116,5 @@ a.tix svg{width:17px;height:17px;flex:none}
 .lbadge svg,.lb.lf svg{width:15px;height:15px;display:block}
 #mbadge svg{width:10px;height:10px;display:block}
 .badge,.lbadge,.ibadge,.lb.pn,.lb.lf,#mbadge,#sbadge,#rbadge,#dbadge,#lbadge{color:#fff}
+/* five languages make the language bar wider than on the other stations: on a phone the credits line wraps before it instead of running under it */
+@media (max-width:600px){#attr{max-width:calc(100vw - 225px)}}
