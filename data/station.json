@@ -1,0 +1,2102 @@
+{
+ "id": "czantoria",
+ "name": "Czantoria",
+ "title": "Czantoria — mapa 3D tras",
+ "desc": "Interaktywna mapa 3D Kolei Linowej Czantoria w Ustroniu z prawdziwą rzeźbą terenu, lasem, koleją krzesełkową i wyciągami Faturka i Solisko. Dotykasz trasy, wyciągu, kasy lub parkingu, widzisz stan dnia, pogodę, cennik karnetów i drogę z parkingu na start trasy; możesz zjechać trasą w 3D. Pięć języków jak na stronie ośrodka.",
+ "theme": "theme.css",
+ "tix": "<svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M3 6h14v2.3a1.7 1.7 0 000 3.4V14H3v-2.3a1.7 1.7 0 000-3.4z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M12.2 6.6v6.8\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"1.6 1.6\"/></svg>",
+ "home": {
+  "tgt": [
+   630,
+   158
+  ],
+  "tgtP": [
+   380,
+   0
+  ],
+  "dir": [
+   0.75,
+   0.8,
+   -0.6
+  ],
+  "dirP": [
+   0.2,
+   1.2,
+   -1.0
+  ],
+  "dist": [
+   2950,
+   3800
+  ]
+ },
+ "links": {
+  "skipass": "https://czantoria.net/sklep/",
+  "cams": "https://czantoria.net/praktyczne-informacje/#kamery",
+  "site": "https://czantoria.net/"
+ },
+ "svc": [
+  "kasa",
+  "szkola",
+  "gora",
+  "las",
+  "nabarana",
+  "lisia",
+  "p1",
+  "p2",
+  "p3",
+  "pkp",
+  "pks",
+  "wieza",
+  "cam1",
+  "cam2",
+  "cam3"
+ ],
+ "poiHash": {
+  "kasa": "dolna-stacja",
+  "szkola": "ski-centrum",
+  "gora": "gorna-stacja",
+  "las": "magiczny-las",
+  "nabarana": "nabarana",
+  "lisia": "lisia-polana",
+  "p1": "parking-1",
+  "p2": "parking-2",
+  "p3": "parking-3",
+  "pkp": "pkp-ustron-polana",
+  "pks": "przystanek",
+  "wieza": "wieza-widokowa",
+  "cam1": "kamera-gorna-stacja",
+  "cam2": "kamera-faturka",
+  "cam3": "kamera-dolna-stacja"
+ },
+ "pText": {
+  "kasa": "A",
+  "szkola": "B",
+  "gora": "C",
+  "las": "D"
+ },
+ "far": [
+  "szkola",
+  "gora",
+  "las",
+  "wieza"
+ ],
+ "poiCam": {
+  "wieza": [
+   95,
+   42,
+   15
+  ]
+ },
+ "spread": true,
+ "parks": [
+  "p1",
+  "p2",
+  "p3"
+ ],
+ "langs": [
+  [
+   "pl",
+   "PL"
+  ],
+  [
+   "en",
+   "EN"
+  ],
+  [
+   "de",
+   "DE"
+  ],
+  [
+   "ua",
+   "UA"
+  ],
+  [
+   "cs",
+   "CZ"
+  ]
+ ],
+ "icons": {
+  "hub": {
+   "c": "#1E3664",
+   "s": "<circle cx=\"10\" cy=\"10\" r=\"3.2\" fill=\"#fff\"/>"
+  },
+  "sled": {
+   "c": "#1E3664",
+   "s": "<path d=\"M3.5 13.5h11a2.4 2.4 0 002.4-2.4\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5.5 13.5V10h7.5v3.5M6.6 16h8\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "kids": {
+   "c": "#1E3664",
+   "s": "<circle cx=\"7\" cy=\"4.6\" r=\"1.7\" fill=\"#fff\"/><circle cx=\"13.8\" cy=\"8.6\" r=\"1.4\" fill=\"#fff\"/><path d=\"M7 7v5M4.6 9.2h4.8M7 12l-1.8 4M7 12l1.8 4M13.8 10.6v3M12.2 11.8h3.2M13.8 13.6l-1.2 2.6M13.8 13.6l1.2 2.6\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  },
+  "train": {
+   "c": "#1E3664",
+   "s": "<rect x=\"5\" y=\"3.4\" width=\"10\" height=\"10.6\" rx=\"2.4\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 9.4h10M7.2 14l-2 2.8M12.8 14l2 2.8\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"7.8\" cy=\"11.7\" r=\".95\" fill=\"#fff\"/><circle cx=\"12.2\" cy=\"11.7\" r=\".95\" fill=\"#fff\"/>"
+  },
+  "bus": {
+   "c": "#1E3664",
+   "s": "<rect x=\"4\" y=\"3.4\" width=\"12\" height=\"11\" rx=\"2.2\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M4 9h12M6.4 14.4v2M13.6 14.4v2\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"7\" cy=\"11.8\" r=\".95\" fill=\"#fff\"/><circle cx=\"13\" cy=\"11.8\" r=\".95\" fill=\"#fff\"/>"
+  },
+  "food": {
+   "c": "#1E3664"
+  },
+  "camera": {
+   "c": "#1E3664"
+  },
+  "parking": {
+   "c": "#1d9fe0"
+  },
+  "tower": {
+   "c": "#1E3664",
+   "s": "<path d=\"M6.8 17l2.1-10.6h2.2L13.2 17M6 6.4h8M7 6.4l3-3.2 3 3.2M8.4 10.6h3.2M7.7 14h4.6\" stroke=\"#fff\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+  }
+ },
+ "liftCol": {
+  "K": "#1E3664",
+  "3": "#0f7d8c",
+  "4": "#0f7d8c"
+ },
+ "liftIcon": {
+  "K": "<svg viewBox=\"0 0 20 20\" width=\"15\" height=\"15\" aria-hidden=\"true\"><path d=\"M2 5.2L18 2.6\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M10 4v4.6\" stroke=\"#fff\" stroke-width=\"1.5\"/><path d=\"M5.6 8.6h8.8v4.4M5.6 8.6v7.2h8.8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "3": "<svg viewBox=\"0 0 20 20\" width=\"15\" height=\"15\" aria-hidden=\"true\"><path d=\"M2 5.2L18 2.6\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M10 4v9.6M6.2 13.6h7.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></svg>",
+  "4": "<svg viewBox=\"0 0 20 20\" width=\"15\" height=\"15\" aria-hidden=\"true\"><path d=\"M2 5.2L18 2.6\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><path d=\"M10 4v8.4\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"10\" cy=\"14.6\" r=\"2.6\" fill=\"#fff\"/></svg>"
+ },
+ "liftKind": {
+  "K": {
+   "pl": "Kolej linowa krzesełkowa 4-os. „Czantoria”",
+   "ua": "Крісельна канатна дорога на 4 місця «Czantoria»",
+   "en": "4-seat chairlift “Czantoria”",
+   "de": "4er-Sesselbahn „Czantoria“",
+   "cs": "Čtyřsedačková lanovka „Czantoria“"
+  },
+  "3": {
+   "pl": "Wyciąg orczykowy „Faturka”",
+   "ua": "Бугельний підйомник «Faturka»",
+   "en": "T-bar lift “Faturka”",
+   "de": "Schlepplift „Faturka“",
+   "cs": "Kotvový vlek „Faturka“"
+  },
+  "4": {
+   "pl": "Wyciąg talerzykowy „Solisko”",
+   "ua": "Бугель-тарілка «Solisko»",
+   "en": "Platter lift “Solisko”",
+   "de": "Tellerlift „Solisko“",
+   "cs": "Talířový vlek „Solisko“"
+  }
+ },
+ "liftShort": {
+  "K": {
+   "pl": "Kolej linowa",
+   "ua": "Канатна дорога",
+   "en": "Chairlift",
+   "de": "Sesselbahn",
+   "cs": "Lanovka"
+  },
+  "3": {
+   "pl": "Wyciąg Faturka",
+   "ua": "Підйомник Faturka",
+   "en": "Faturka lift",
+   "de": "Lift Faturka",
+   "cs": "Vlek Faturka"
+  },
+  "4": {
+   "pl": "Wyciąg Solisko",
+   "ua": "Підйомник Solisko",
+   "en": "Solisko lift",
+   "de": "Lift Solisko",
+   "cs": "Vlek Solisko"
+  }
+ },
+ "liftBack": {
+  "K": {
+   "pl": "Wjedź koleją linową",
+   "ua": "Піднятися канатною дорогою",
+   "en": "Ride the chairlift",
+   "de": "Mit der Sesselbahn hoch",
+   "cs": "Vyjet lanovkou"
+  },
+  "3": {
+   "pl": "Wjedź wyciągiem Faturka",
+   "ua": "Піднятися підйомником Faturka",
+   "en": "Ride the Faturka lift",
+   "de": "Mit dem Lift Faturka hoch",
+   "cs": "Vyjet vlekem Faturka"
+  },
+  "4": {
+   "pl": "Wjedź wyciągiem Solisko",
+   "ua": "Піднятися підйомником Solisko",
+   "en": "Ride the Solisko lift",
+   "de": "Mit dem Lift Solisko hoch",
+   "cs": "Vyjet vlekem Solisko"
+  }
+ },
+ "pisteName": {
+  "1": {
+   "pl": "Trasa 1 · FIS",
+   "ua": "Траса 1 · FIS",
+   "en": "Piste 1 · FIS",
+   "de": "Piste 1 · FIS",
+   "cs": "Sjezdovka 1 · FIS"
+  },
+  "2": {
+   "pl": "Trasa 2",
+   "ua": "Траса 2",
+   "en": "Piste 2",
+   "de": "Piste 2",
+   "cs": "Sjezdovka 2"
+  },
+  "3": {
+   "pl": "Trasa Faturka",
+   "ua": "Траса Faturka",
+   "en": "Faturka piste",
+   "de": "Piste Faturka",
+   "cs": "Sjezdovka Faturka"
+  },
+  "4": {
+   "pl": "Trasa Solisko",
+   "ua": "Траса Solisko",
+   "en": "Solisko piste",
+   "de": "Piste Solisko",
+   "cs": "Sjezdovka Solisko"
+  }
+ },
+ "endName": {
+  "1": {
+   "pl": "meta przy dolnej stacji kolei",
+   "ua": "фініш біля нижньої станції канатної дороги",
+   "en": "finish at the chairlift base station",
+   "de": "Ziel an der Talstation der Sesselbahn",
+   "cs": "cíl u dolní stanice lanovky"
+  },
+  "2": {
+   "pl": "meta przy dolnej stacji kolei",
+   "ua": "фініш біля нижньої станції канатної дороги",
+   "en": "finish at the chairlift base station",
+   "de": "Ziel an der Talstation der Sesselbahn",
+   "cs": "cíl u dolní stanice lanovky"
+  },
+  "3": {
+   "pl": "meta przy dolnej stacji wyciągu Faturka",
+   "ua": "фініш біля нижньої станції підйомника Faturka",
+   "en": "finish at the Faturka lift base",
+   "de": "Ziel an der Talstation des Lifts Faturka",
+   "cs": "cíl u dolní stanice vleku Faturka"
+  },
+  "4": {
+   "pl": "meta przy dolnej stacji wyciągu Solisko",
+   "ua": "фініш біля нижньої станції підйомника Solisko",
+   "en": "finish at the Solisko lift base",
+   "de": "Ziel an der Talstation des Lifts Solisko",
+   "cs": "cíl u dolní stanice vleku Solisko"
+  }
+ },
+ "ui": {
+  "de": {
+   "sub": "Ustroń · Schlesische Beskiden",
+   "runs": "Pisten",
+   "lifts": "Lifte",
+   "svc": "Service",
+   "top": "Gipfel",
+   "bottom": "Talstation",
+   "liftA": "Lift A · 4er",
+   "piste": "Piste",
+   "diff": {
+    "green": "Anfänger",
+    "blue": "blau",
+    "red": "rot",
+    "black": "schwarz"
+   },
+   "start": "Start auf",
+   "len": "Länge",
+   "drop": "Höhenunterschied",
+   "maxg": "max. Gefälle",
+   "ride": "Piste abfahren",
+   "alt": "Höhe",
+   "dist": "Strecke",
+   "speed": "km/h",
+   "up": "aufgestiegen",
+   "done": "Abfahrt beendet",
+   "from": "Vom Start bis ins Ziel",
+   "finish": "Ziel",
+   "again": "Noch einmal",
+   "change": "Andere Piste",
+   "menu": "Hauptmenü",
+   "steep": "steilste Stelle",
+   "liftOf": "Lift",
+   "cap": "P./h",
+   "rise": "Höhengewinn",
+   "loading": "Gelände wird geladen…",
+   "hint": "Ziehen zum Drehen · zwei Finger zum Zoomen",
+   "srcBtn": "Datenquellen",
+   "src": "Gelände und Wald: GUGiK, digitale Gelände- und Oberflächenmodelle (1-m-Raster) und Orthofoto. Pisten, Lifte, Gebäude und Straßen: © OpenStreetMap contributors (ODbL); Piste Solisko nach dem Pistenplan der Station gezeichnet. Pisten- und Liftlängen, Förderleistung, Zeiten, Preise, Telefonnummern und Kameras: czantoria.net und das Status-Widget der Station. Wetter: Open-Meteo. Höhenunterschiede und Gefälle aus dem Geländemodell berechnet. Lage von Kassen, Kameras und Services ungefähr. Demoversion.",
+   "capT": "Förderleistung",
+   "kinds": {
+    "chair": "4er-Sesselbahn",
+    "platter": "Tellerlift",
+    "carpet": "Förderband",
+    "rope": "Seillift"
+   },
+   "liftLen": "Länge",
+   "where": "Czantoria · Ustroń",
+   "endC": "Ziel am Lift C",
+   "endV": "Ziel im Tal",
+   "along": "entlang Lift",
+   "litv": {
+    "yes": "abends beleuchtet",
+    "top": "oberer Teil beleuchtet",
+    "no": "nicht beleuchtet"
+   },
+   "litL": "abends beleuchtet",
+   "viaC": "Lift C auf halber Strecke",
+   "towing": "Lift C",
+   "rideUp": "Hochfahren",
+   "atTop": "Sie sind oben",
+   "pick": "Von hier abfahren",
+   "liftBack": "Mit dem Lift",
+   "reach": "von der Talstation",
+   "walk": "Zur Kasse",
+   "walkU": "Min. zu Fuß",
+   "easy": "Anfängermodus",
+   "easyS": "nur leichte Pisten und die Lifte dorthin",
+   "how": "Anfahrt",
+   "howT": "Weg zur Piste",
+   "fromQ": "Von",
+   "walkS": "zu Fuß",
+   "total": "vom Parkplatz bis zum Start",
+   "rideAll": "Den ganzen Weg fahren",
+   "stPark": "→ Kasse",
+   "stKasa": "Kasse → Lift",
+   "stStart": "Start der Piste",
+   "stGlide": "Kurz zum Start gleiten",
+   "share": "Teilen",
+   "copied": "Link kopiert",
+   "copyAsk": "Link kopieren:",
+   "wTitle": "Bedingungen",
+   "asOf": "Stand",
+   "openToday": "Heute geöffnet",
+   "closedToday": "Heute geschlossen",
+   "days": [
+    "Heute",
+    "Morgen",
+    "Übermorgen"
+   ],
+   "closedD": "geschlossen",
+   "pOpen": "offen",
+   "pClosed": "geschlossen",
+   "lOpen": "in Betrieb",
+   "lClosed": "geschlossen",
+   "summit": "Berg",
+   "base": "Tal",
+   "wind": "Wind",
+   "gust": "Böen",
+   "snowM": "Schnee (Modell)",
+   "fall": "Neuschnee",
+   "sampleB": "Typischen Saisontag zeigen",
+   "realB": "Zurück zu heute",
+   "sampleL": "Beispiel: ein typischer Tag in der Saison",
+   "stNote": "Pisten- und Liftstatus, Öffnungszeiten: Status-Widget auf czantoria.net (Stand 18.12.2026). Wetter: Open-Meteo-Vorhersage für die Höhe der Tal- und Bergstation (ein Modell, keine Messung am Hang).",
+   "stOff": "Station heute geschlossen",
+   "camsB": "Live-Kameras",
+   "runsT": "Pisten",
+   "liftsT": "Lifte",
+   "wx": {
+    "clear": "klar",
+    "part": "teils bewölkt",
+    "cloud": "bewölkt",
+    "fog": "Nebel",
+    "drizzle": "Nieselregen",
+    "rain": "Regen",
+    "snow": "Schnee",
+    "sleet": "Schneeregen",
+    "storm": "Gewitter"
+   },
+   "nowTo": "Geöffnet bis {h}",
+   "nowFrom": "Heute ab {h}",
+   "nowGroom": "Pause bis {h} · Pistenpflege",
+   "nowOver": "Für heute geschlossen",
+   "tomFrom": "morgen ab {h}",
+   "usual": "Normalerweise {h}",
+   "news": "Hinweis der Station",
+   "snow24": "Schnee in 24 h",
+   "rain24": "Regen in 24 h",
+   "unsure": "Die heutigen Zeiten ließen sich nicht prüfen. Das sind die üblichen Zeiten der Station: vor der Fahrt bitte anrufen oder die Website ansehen.",
+   "wxOld": "Das Wetter erscheint, sobald Sie wieder online sind.",
+   "me": "Wo bin ich?",
+   "meNo": "Diese Vorschau hat keinen Zugriff auf Ihren Standort. Auf der Website der Station zeigt diese Taste Sie auf der Karte, wenn Sie am Hang sind.",
+   "meDemo": "Beispiel zeigen",
+   "meFar": "Sie sind {d} km von der Station entfernt. Am Hang zeige ich Sie auf der Karte.",
+   "meHere": "Sie sind hier",
+   "meWait": "Standort wird gesucht…",
+   "meDen": "Ohne Standortfreigabe kann ich Sie nicht auf der Karte zeigen.",
+   "meDemoL": "Beispiel",
+   "onP": "auf Piste",
+   "alt2": "ü. M.",
+   "toKasa": "zur Kasse",
+   "compass": "Norden oben",
+   "home": "Übersicht",
+   "view": "Ansicht",
+   "full": "Vollbild",
+   "fullX": "Vollbild beenden",
+   "moodT": "Tageszeit",
+   "mood": {
+    "day": "Tag",
+    "eve": "Abend",
+    "night": "Nacht"
+   },
+   "snowing": "Schneefall",
+   "nightL": "Abends sind die Pisten 1, Faturka und Solisko beleuchtet · Abendskilauf Do–So 17:30–20:30",
+   "priceT": "Skipässe · Preise Winter 2026/2027 (Kasse)",
+   "normal": "Normal",
+   "reduced": "Ermäßigt",
+   "buy": "Tickets online kaufen",
+   "prices": [
+    [
+     "2-Stunden-Karte",
+     130,
+     120
+    ],
+    [
+     "3-Stunden-Abendkarte (17:30–20:30)",
+     110,
+     100
+    ],
+    [
+     "Tageskarte (8:00–15:00)",
+     170,
+     160
+    ],
+    [
+     "4-Stunden-Karte, flexibel",
+     150,
+     0
+    ],
+    [
+     "Solisko + Lisia Polana · 1 Std.",
+     40,
+     0
+    ],
+    [
+     "Punktekarte · 10 Fahrten",
+     145,
+     0
+    ],
+    [
+     "Familie 2+2 · Tag",
+     600,
+     0
+    ],
+    [
+     "Sesselbahn einfach (Touristen)",
+     38,
+     34
+    ],
+    [
+     "Sesselbahn Berg- und Talfahrt (Touristen)",
+     48,
+     42
+    ]
+   ],
+   "priceNote": "Ermäßigt: Kinder von 4 bis 16 Jahren. Kinder unter 4 frei. Online günstiger: 2 Std. 110 zł, Abend 98 zł, Tag 150 zł. Super Senior 70+: 80 zł (3 Std. tagsüber). Solisko + Lisia Polana 2 Std.: 80 zł. Familie 2+1 440 zł, 2+3 750 zł. Fahrtenkarten: 50 Fahrten 650 zł, 1 Fahrt 37 zł; 1 Fahrt = Sesselbahn oder 2 × Faturka oder 3 × Solisko. Fahrrad auf der Sesselbahn 40 zł. Kartenpfand 10 zł. Skipässe gelten nicht von 15:00 bis 17:30.",
+   "camOpen": "Livebild öffnen"
+  },
+  "cs": {
+   "sub": "Ustroň · Slezské Beskydy",
+   "runs": "Sjezdovky",
+   "lifts": "Vleky",
+   "svc": "Služby",
+   "top": "Vrchol",
+   "bottom": "Dolní stanice",
+   "liftA": "lanovka A · 4místná",
+   "piste": "Sjezdovka",
+   "diff": {
+    "green": "pro začátečníky",
+    "blue": "modrá",
+    "red": "červená",
+    "black": "černá"
+   },
+   "start": "start v",
+   "len": "délka",
+   "drop": "převýšení",
+   "maxg": "max. sklon",
+   "ride": "Sjet sjezdovku",
+   "alt": "výška",
+   "dist": "vzdálenost",
+   "speed": "km/h",
+   "up": "nastoupáno",
+   "done": "Jízda dokončena",
+   "from": "Od startu do cíle",
+   "finish": "cíl",
+   "again": "Jet znovu",
+   "change": "Jiná sjezdovka",
+   "menu": "Hlavní nabídka",
+   "steep": "nejprudší",
+   "liftOf": "Vlek",
+   "cap": "os./h",
+   "rise": "převýšení",
+   "loading": "Načítám terén…",
+   "hint": "Tažením otočíte · dvěma prsty přiblížíte",
+   "srcBtn": "Zdroje dat",
+   "src": "Terén a les: GUGiK, digitální model terénu a povrchu (mřížka 1 m) a ortofoto. Sjezdovky, vleky, budovy a silnice: © OpenStreetMap contributors (ODbL); sjezdovka Solisko dokreslena podle mapy střediska. Délky sjezdovek a vleků, kapacita, provozní doba, ceny, telefony a kamery: czantoria.net a widget stavu střediska. Počasí: Open-Meteo. Převýšení a sklony spočítány z modelu terénu. Polohy pokladen, kamer a služeb jsou orientační. Ukázková verze.",
+   "capT": "kapacita",
+   "kinds": {
+    "chair": "Čtyřsedačková lanovka",
+    "platter": "Talířový vlek",
+    "carpet": "Pás pro začátečníky",
+    "rope": "Lanový vlek"
+   },
+   "liftLen": "délka",
+   "where": "Czantoria · Ustroň",
+   "endC": "cíl u vleku C",
+   "endV": "cíl v údolí",
+   "along": "podél vleku",
+   "litv": {
+    "yes": "večer osvětlená",
+    "top": "osvětlená horní část",
+    "no": "neosvětlená"
+   },
+   "litL": "večer osvětlená",
+   "viaC": "vlek C v polovině",
+   "towing": "vlek C",
+   "rideUp": "Vyjet nahoru",
+   "atTop": "Jste nahoře",
+   "pick": "Sjet odtud",
+   "liftBack": "Vyjet vlekem",
+   "reach": "od dolní stanice",
+   "walk": "K pokladně",
+   "walkU": "min pěšky",
+   "easy": "Režim pro začátečníky",
+   "easyS": "jen snadné sjezdovky a vleky k nim",
+   "how": "Jak se dostat",
+   "howT": "Cesta na sjezdovku",
+   "fromQ": "Odkud",
+   "walkS": "pěšky",
+   "total": "z parkoviště na start",
+   "rideAll": "Projet celou cestu",
+   "stPark": "→ pokladna",
+   "stKasa": "Pokladna → vlek",
+   "stStart": "Start sjezdovky",
+   "stGlide": "Krátký dojezd ke startu",
+   "share": "Sdílet",
+   "copied": "Odkaz zkopírován",
+   "copyAsk": "Zkopírujte odkaz:",
+   "wTitle": "Podmínky",
+   "asOf": "stav k",
+   "openToday": "Dnes otevřeno",
+   "closedToday": "Dnes zavřeno",
+   "days": [
+    "Dnes",
+    "Zítra",
+    "Pozítří"
+   ],
+   "closedD": "zavřeno",
+   "pOpen": "otevřená",
+   "pClosed": "zavřená",
+   "lOpen": "v provozu",
+   "lClosed": "mimo provoz",
+   "summit": "Nahoře",
+   "base": "Dole",
+   "wind": "vítr",
+   "gust": "nárazy",
+   "snowM": "sníh (model)",
+   "fall": "nový sníh",
+   "sampleB": "Ukázat typický den sezóny",
+   "realB": "Zpět na dnešek",
+   "sampleL": "Příklad: typický den v sezóně",
+   "stNote": "Stav sjezdovek, vleků a provozní doba: widget stavu na webu czantoria.net (stav 18. 12. 2026). Počasí: předpověď Open-Meteo pro výšku dolní a horní stanice (model, ne měření na svahu).",
+   "stOff": "Středisko je dnes zavřené",
+   "camsB": "Živé kamery",
+   "runsT": "Sjezdovky",
+   "liftsT": "Vleky",
+   "wx": {
+    "clear": "jasno",
+    "part": "polojasno",
+    "cloud": "oblačno",
+    "fog": "mlha",
+    "drizzle": "mrholení",
+    "rain": "déšť",
+    "snow": "sníh",
+    "sleet": "déšť se sněhem",
+    "storm": "bouřka"
+   },
+   "nowTo": "Otevřeno do {h}",
+   "nowFrom": "Dnes od {h}",
+   "nowGroom": "Přestávka do {h} · úprava sjezdovek",
+   "nowOver": "Pro dnešek zavřeno",
+   "tomFrom": "zítra od {h}",
+   "usual": "Obvykle {h}",
+   "news": "Oznámení střediska",
+   "snow24": "sníh za 24 h",
+   "rain24": "déšť za 24 h",
+   "unsure": "Dnešní provozní dobu se nepodařilo ověřit. Toto je obvyklá provozní doba střediska: před cestou zavolejte nebo se podívejte na jeho web.",
+   "wxOld": "Počasí se ukáže, až budete znovu online.",
+   "me": "Kde jsem?",
+   "meNo": "Tento náhled nemá přístup k vaší poloze. Na webu střediska vás toto tlačítko ukáže na mapě, když jste na svahu.",
+   "meDemo": "Ukázat příklad",
+   "meFar": "Jste {d} km od střediska. Na svahu vás ukážu na mapě.",
+   "meHere": "Jste zde",
+   "meWait": "Hledám vás…",
+   "meDen": "Bez povolení polohy vás nemohu ukázat na mapě.",
+   "meDemoL": "příklad",
+   "onP": "na sjezdovce",
+   "alt2": "n. m.",
+   "toKasa": "k pokladně",
+   "compass": "Sever nahoru",
+   "home": "Přehled",
+   "view": "Zobrazení",
+   "full": "Celá obrazovka",
+   "fullX": "Ukončit celou obrazovku",
+   "moodT": "Denní doba",
+   "mood": {
+    "day": "Den",
+    "eve": "Večer",
+    "night": "Noc"
+   },
+   "snowing": "Sněžení",
+   "nightL": "Večer jsou osvětlené sjezdovky 1, Faturka a Solisko · večerní lyžování čt–ne 17:30–20:30",
+   "priceT": "Skipasy · ceník zima 2026/2027 (pokladna)",
+   "normal": "základní",
+   "reduced": "zlevněný",
+   "buy": "Koupit jízdenku online",
+   "prices": [
+    [
+     "Skipas na 2 hodiny",
+     130,
+     120
+    ],
+    [
+     "Večerní na 3 hodiny (17:30–20:30)",
+     110,
+     100
+    ],
+    [
+     "Celodenní (8:00–15:00)",
+     170,
+     160
+    ],
+    [
+     "Flexibilní na 4 hodiny",
+     150,
+     0
+    ],
+    [
+     "Solisko + Lisia Polana · 1 h",
+     40,
+     0
+    ],
+    [
+     "Jízdy · 10 jízd",
+     145,
+     0
+    ],
+    [
+     "Rodinný 2+2 · denní",
+     600,
+     0
+    ],
+    [
+     "Lanovka jedním směrem (turistická)",
+     38,
+     34
+    ],
+    [
+     "Lanovka nahoru i dolů (turistická)",
+     48,
+     42
+    ]
+   ],
+   "priceNote": "Zlevněný: děti 4–16 let. Děti do 4 let zdarma. Online levněji: 2 h 110 zł, večerní 98 zł, celodenní 150 zł. Super Senior 70+: 80 zł (3 h přes den). Solisko + Lisia Polana na 2 h: 80 zł. Rodinné 2+1 440 zł, 2+3 750 zł. Jízdy: 50 jízd 650 zł, 1 jízda 37 zł; 1 jízda = lanovka, nebo 2 × Faturka, nebo 3 × Solisko. Kolo na lanovku 40 zł. Záloha na kartu 10 zł. Skipasy neplatí 15:00–17:30.",
+   "camOpen": "Otevřít živý obraz"
+  }
+ },
+ "i18n": {
+  "pl": {
+   "sub": "Ustroń · Beskid Śląski",
+   "where": "Czantoria · Ustroń",
+   "tix": "Bilety",
+   "stKasa": "Kasa →",
+   "nightL": "Wieczorem oświetlone są trasy 1, Faturka i Solisko · jazda wieczorna czw.–niedz. 17:30–20:30",
+   "stNote": "Stan tras, wyciągów i godziny: widżet stanu ośrodka na stronie czantoria.net (odczyt 18.12.2026). Pogoda: prognoza Open-Meteo dla wysokości dolnej i górnej stacji (model, nie pomiar na stoku).",
+   "priceT": "Karnety · cennik zima 2026/2027 (kasa)",
+   "normal": "normalny",
+   "reduced": "ulgowy",
+   "buy": "Kup bilet online",
+   "prices": [
+    [
+     "Karnet 2-godzinny",
+     130,
+     120
+    ],
+    [
+     "Karnet 3-godzinny wieczorny (17:30–20:30)",
+     110,
+     100
+    ],
+    [
+     "Karnet dzienny (8:00–15:00)",
+     170,
+     160
+    ],
+    [
+     "Karnet 4-godzinny elastyczny",
+     150,
+     0
+    ],
+    [
+     "Solisko + Lisia Polana · 1 godz.",
+     40,
+     0
+    ],
+    [
+     "Wyjazdowy · 10 wyjazdów",
+     145,
+     0
+    ],
+    [
+     "Rodzinny 2+2 · dzienny",
+     600,
+     0
+    ],
+    [
+     "Kolej w jedną stronę (bilet turystyczny)",
+     38,
+     34
+    ],
+    [
+     "Kolej góra–dół (bilet turystyczny)",
+     48,
+     42
+    ]
+   ],
+   "priceNote": "Ulgowy: dzieci 4–16 lat. Dzieci do 4 lat bezpłatnie. Online taniej: 2 godz. 110 zł, wieczorny 98 zł, dzienny 150 zł. Super Senior 70+: 80 zł (3 godz. w dzień). Solisko + Lisia Polana 2 godz.: 80 zł. Rodzinne 2+1 440 zł, 2+3 750 zł. Wyjazdowe: 50 wyjazdów 650 zł, 1 wyjazd 37 zł; 1 wyjazd = kolej albo 2 × Faturka albo 3 × Solisko. Rower na kolej 40 zł. Kaucja za kartę 10 zł. Karnety są nieaktywne 15:00–17:30.",
+   "src": "Rzeźba terenu i las: GUGiK, numeryczny model terenu i pokrycia terenu (siatka 1 m) oraz ortofotomapa. Trasy, wyciągi, budynki i drogi: © OpenStreetMap contributors (ODbL); trasa Solisko dorysowana według mapy ośrodka. Długości tras i wyciągów, przepustowość, godziny, ceny, telefony i kamery: strona czantoria.net i widżet stanu ośrodka. Pogoda: Open-Meteo. Przewyższenia i nachylenia policzone z modelu terenu. Miejsca kas, kamer i punktów usług są orientacyjne. Wersja demonstracyjna.",
+   "poi": {
+    "kasa": {
+     "n": "A · Dolna stacja kolei",
+     "k": "Kasy · karnety · bilety na kolej",
+     "w": "ul. 3 Maja 130, Ustroń Polana — start kolei linowej",
+     "rows": [
+      [
+       "Kolej (pon.–śr., pt.)",
+       "8:00–15:30"
+      ],
+      [
+       "Kolej (czw.)",
+       "8:30–15:30"
+      ],
+      [
+       "Kolej (sob.–niedz.)",
+       "8:00–18:30"
+      ],
+      [
+       "Jazda wieczorna",
+       "czw.–niedz. 17:30–20:30"
+      ],
+      [
+       "Telefon",
+       "+48 33 854 35 50",
+       "+48338543550"
+      ],
+      [
+       "E-mail",
+       "info@czantoria.net"
+      ],
+      [
+       "Na miejscu",
+       "kawiarnia Stacja Zero, WC, szafki"
+      ]
+     ]
+    },
+    "szkola": {
+     "n": "B · Ski Centrum Ustroń",
+     "k": "Szkoła narciarska · wypożyczalnia · serwis",
+     "w": "Lisia Polana, przy wyciągu Solisko",
+     "rows": [
+      [
+       "Wypożyczalnia",
+       "ponad 200 kompletów"
+      ],
+      [
+       "Centrum testowe",
+       "Völkl, Head"
+      ],
+      [
+       "Dla dzieci",
+       "przedszkole narciarskie"
+      ],
+      [
+       "Telefon",
+       "+48 533 910 216",
+       "+48533910216"
+      ]
+     ]
+    },
+    "gora": {
+     "n": "C · Górna stacja · Polana Stokłosica",
+     "k": "Kasa · gastronomia · punkt medyczny",
+     "w": "Ok. 850 m n.p.m. — start tras 1, 2 i Faturka",
+     "rows": [
+      [
+       "Na miejscu",
+       "kasa, punkt medyczny, WC"
+      ],
+      [
+       "GOPR",
+       "985 · 601 100 300",
+       "601100300"
+      ],
+      [
+       "Numer alarmowy",
+       "112",
+       "112"
+      ]
+     ]
+    },
+    "las": {
+     "n": "D · Magiczny Las Czantorii",
+     "k": "Ogród świateł · górka saneczkowa",
+     "w": "Teren przy górnej stacji kolei",
+     "rows": [
+      [
+       "Czynny",
+       "6.12–7.03, w godzinach pracy kolei"
+      ],
+      [
+       "Wstęp",
+       "bezpłatny"
+      ],
+      [
+       "Górka saneczkowa",
+       "bezpłatna, ślizgi w sklepiku"
+      ]
+     ]
+    },
+    "nabarana": {
+     "n": "Nabarana · Górska Restauracja",
+     "k": "Restauracja",
+     "w": "Polana Stokłosica, w miejscu dawnego baru z 1976 r.",
+     "rows": [
+      [
+       "Otwarcie",
+       "grudzień 2026"
+      ]
+     ]
+    },
+    "lisia": {
+     "n": "Lisia Polana",
+     "k": "Dla dzieci i początkujących",
+     "w": "Obok wyciągu Solisko: taśma i wyciąg talerzykowy",
+     "rows": [
+      [
+       "Bilet Solisko + Lisia Polana",
+       "40 zł / 1 godz. · 80 zł / 2 godz."
+      ]
+     ]
+    },
+    "p1": {
+     "n": "Parking przy dolnej stacji",
+     "k": "Parking · płatny, niestrzeżony",
+     "w": "Od północy, przy dolnej stacji kolei",
+     "rows": [
+      [
+       "Samochód osobowy",
+       "20 zł"
+      ],
+      [
+       "Motocykl · bus · autokar",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Płatność",
+       "parkomat lub aplikacja (kod QR)"
+      ]
+     ]
+    },
+    "p2": {
+     "n": "Parking przy kolei",
+     "k": "Parking · płatny, niestrzeżony",
+     "w": "Między dolną stacją a dworcem PKP",
+     "rows": [
+      [
+       "Samochód osobowy",
+       "20 zł"
+      ],
+      [
+       "Motocykl · bus · autokar",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Płatność",
+       "parkomat lub aplikacja (kod QR)"
+      ]
+     ]
+    },
+    "p3": {
+     "n": "Parking przy dworcu",
+     "k": "Parking · płatny, niestrzeżony",
+     "w": "Przy dworcu PKP Ustroń Polana",
+     "rows": [
+      [
+       "Samochód osobowy",
+       "20 zł"
+      ],
+      [
+       "Motocykl · bus · autokar",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Płatność",
+       "parkomat lub aplikacja (kod QR)"
+      ]
+     ]
+    },
+    "pkp": {
+     "n": "PKP Ustroń Polana",
+     "k": "Pociąg",
+     "w": "Ok. 5 min pieszo do kasy",
+     "rows": []
+    },
+    "pks": {
+     "n": "Przystanek autobusowy",
+     "k": "Autobus",
+     "w": "Ok. 7 min pieszo do kasy",
+     "rows": []
+    },
+    "wieza": {
+     "n": "Wieża widokowa · Czantoria Wielka",
+     "k": "Punkt widokowy · osobny bilet",
+     "w": "995 m n.p.m. — ok. 30 min pieszo szlakiem od górnej stacji",
+     "rows": []
+    },
+    "cam1": {
+     "n": "Kamera: górna stacja",
+     "k": "Kamera na żywo",
+     "w": "Polana Stokłosica, nad trasą 1 (miejsce orientacyjne)",
+     "rows": []
+    },
+    "cam2": {
+     "n": "Kamera: Faturka",
+     "k": "Kamera na żywo",
+     "w": "Górna stacja wyciągu Faturka (miejsce orientacyjne)",
+     "rows": []
+    },
+    "cam3": {
+     "n": "Kamera: dolna stacja",
+     "k": "Kamera na żywo",
+     "w": "Przy dolnej stacji kolei (miejsce orientacyjne)",
+     "rows": []
+    }
+   }
+  },
+  "ua": {
+   "sub": "Устронь · Сілезькі Бескиди",
+   "where": "Чанторія · Устронь",
+   "tix": "Квитки",
+   "stKasa": "Каса →",
+   "nightL": "Увечері освітлені траси 1, Faturka і Solisko · вечірнє катання чт–нд 17:30–20:30",
+   "stNote": "Стан трас, підйомників і години: віджет стану на сайті czantoria.net (знімок 18.12.2026). Погода: прогноз Open-Meteo для висоти нижньої й верхньої станцій (модель, не вимір на схилі).",
+   "priceT": "Скіпаси · ціни зима 2026/2027 (каса)",
+   "normal": "повний",
+   "reduced": "пільговий",
+   "buy": "Купити квиток онлайн",
+   "prices": [
+    [
+     "Скіпас на 2 години",
+     130,
+     120
+    ],
+    [
+     "Вечірній на 3 години (17:30–20:30)",
+     110,
+     100
+    ],
+    [
+     "Денний (8:00–15:00)",
+     170,
+     160
+    ],
+    [
+     "Гнучкий на 4 години",
+     150,
+     0
+    ],
+    [
+     "Solisko + Lisia Polana · 1 год",
+     40,
+     0
+    ],
+    [
+     "На підйоми · 10 підйомів",
+     145,
+     0
+    ],
+    [
+     "Сімейний 2+2 · денний",
+     600,
+     0
+    ],
+    [
+     "Канатна дорога в один бік (туристичний)",
+     38,
+     34
+    ],
+    [
+     "Канатна дорога вгору й униз (туристичний)",
+     48,
+     42
+    ]
+   ],
+   "priceNote": "Пільговий: діти 4–16 років. Діти до 4 років безкоштовно. Онлайн дешевше: 2 год 110 zł, вечірній 98 zł, денний 150 zł. Super Senior 70+: 80 zł (3 год удень). Solisko + Lisia Polana на 2 год: 80 zł. Сімейні 2+1 440 zł, 2+3 750 zł. На підйоми: 50 підйомів 650 zł, 1 підйом 37 zł; 1 підйом = канатна дорога або 2 × Faturka, або 3 × Solisko. Велосипед на канатну дорогу 40 zł. Застава за картку 10 zł. Скіпаси не діють 15:00–17:30.",
+   "src": "Рельєф і ліс: GUGiK, цифрова модель рельєфу й поверхні (сітка 1 м) та ортофотоплан. Траси, підйомники, будинки й дороги: © OpenStreetMap contributors (ODbL); трасу Solisko домальовано за картою станції. Довжини трас і підйомників, пропускна здатність, години, ціни, телефони й камери: сайт czantoria.net і віджет стану станції. Погода: Open-Meteo. Перепади й ухили пораховано з моделі рельєфу. Місця кас, камер і сервісів орієнтовні. Демоверсія.",
+   "poi": {
+    "kasa": {
+     "n": "A · Нижня станція канатної дороги",
+     "k": "Каси · скіпаси · квитки на канатну дорогу",
+     "w": "вул. 3 Maja 130, Устронь-Поляна — старт канатної дороги",
+     "rows": [
+      [
+       "Канатна дорога (пн–ср, пт)",
+       "8:00–15:30"
+      ],
+      [
+       "Канатна дорога (чт)",
+       "8:30–15:30"
+      ],
+      [
+       "Канатна дорога (сб–нд)",
+       "8:00–18:30"
+      ],
+      [
+       "Вечірнє катання",
+       "чт–нд 17:30–20:30"
+      ],
+      [
+       "Телефон",
+       "+48 33 854 35 50",
+       "+48338543550"
+      ],
+      [
+       "E-mail",
+       "info@czantoria.net"
+      ],
+      [
+       "На місці",
+       "кав’ярня Stacja Zero, WC, шафки"
+      ]
+     ]
+    },
+    "szkola": {
+     "n": "B · Ski Centrum Ustroń",
+     "k": "Лижна школа · прокат · сервіс",
+     "w": "Lisia Polana, біля підйомника Solisko",
+     "rows": [
+      [
+       "Прокат",
+       "понад 200 комплектів"
+      ],
+      [
+       "Тест-центр",
+       "Völkl, Head"
+      ],
+      [
+       "Для дітей",
+       "лижний садочок"
+      ],
+      [
+       "Телефон",
+       "+48 533 910 216",
+       "+48533910216"
+      ]
+     ]
+    },
+    "gora": {
+     "n": "C · Верхня станція · Поляна Стоклосиця",
+     "k": "Каса · їжа · медпункт",
+     "w": "Близько 850 м н. р. м. — старт трас 1, 2 і Faturka",
+     "rows": [
+      [
+       "На місці",
+       "каса, медпункт, WC"
+      ],
+      [
+       "GOPR (гірські рятувальники)",
+       "985 · 601 100 300",
+       "601100300"
+      ],
+      [
+       "Екстрений номер",
+       "112",
+       "112"
+      ]
+     ]
+    },
+    "las": {
+     "n": "D · Чарівний ліс Чанторії",
+     "k": "Сад вогнів · гірка для санок",
+     "w": "Біля верхньої станції канатної дороги",
+     "rows": [
+      [
+       "Працює",
+       "6.12–7.03, у години роботи канатної дороги"
+      ],
+      [
+       "Вхід",
+       "безкоштовний"
+      ],
+      [
+       "Гірка для санок",
+       "безкоштовна, ледянки в крамничці"
+      ]
+     ]
+    },
+    "nabarana": {
+     "n": "Nabarana · гірський ресторан",
+     "k": "Ресторан",
+     "w": "Поляна Стоклосиця, на місці колишнього бару 1976 року",
+     "rows": [
+      [
+       "Відкриття",
+       "грудень 2026"
+      ]
+     ]
+    },
+    "lisia": {
+     "n": "Lisia Polana",
+     "k": "Для дітей і початківців",
+     "w": "Біля підйомника Solisko: стрічка й бугель-тарілка",
+     "rows": [
+      [
+       "Квиток Solisko + Lisia Polana",
+       "40 zł / 1 год · 80 zł / 2 год"
+      ]
+     ]
+    },
+    "p1": {
+     "n": "Паркінг біля нижньої станції",
+     "k": "Паркінг · платний, без охорони",
+     "w": "З півночі, біля нижньої станції канатної дороги",
+     "rows": [
+      [
+       "Легковий автомобіль",
+       "20 zł"
+      ],
+      [
+       "Мотоцикл · бус · автобус",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Оплата",
+       "паркомат або застосунок (QR-код)"
+      ]
+     ]
+    },
+    "p2": {
+     "n": "Паркінг біля канатної дороги",
+     "k": "Паркінг · платний, без охорони",
+     "w": "Між нижньою станцією і вокзалом PKP",
+     "rows": [
+      [
+       "Легковий автомобіль",
+       "20 zł"
+      ],
+      [
+       "Мотоцикл · бус · автобус",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Оплата",
+       "паркомат або застосунок (QR-код)"
+      ]
+     ]
+    },
+    "p3": {
+     "n": "Паркінг біля вокзалу",
+     "k": "Паркінг · платний, без охорони",
+     "w": "Біля вокзалу PKP Ustroń Polana",
+     "rows": [
+      [
+       "Легковий автомобіль",
+       "20 zł"
+      ],
+      [
+       "Мотоцикл · бус · автобус",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Оплата",
+       "паркомат або застосунок (QR-код)"
+      ]
+     ]
+    },
+    "pkp": {
+     "n": "Вокзал PKP Ustroń Polana",
+     "k": "Поїзд",
+     "w": "Близько 5 хв пішки до каси",
+     "rows": []
+    },
+    "pks": {
+     "n": "Автобусна зупинка",
+     "k": "Автобус",
+     "w": "Близько 7 хв пішки до каси",
+     "rows": []
+    },
+    "wieza": {
+     "n": "Оглядова вежа · Чанторія Велика",
+     "k": "Оглядовий майданчик · окремий квиток",
+     "w": "995 м н. р. м. — близько 30 хв пішки стежкою від верхньої станції",
+     "rows": []
+    },
+    "cam1": {
+     "n": "Камера: верхня станція",
+     "k": "Камера наживо",
+     "w": "Поляна Стоклосиця, над трасою 1 (місце орієнтовне)",
+     "rows": []
+    },
+    "cam2": {
+     "n": "Камера: Faturka",
+     "k": "Камера наживо",
+     "w": "Верхня станція підйомника Faturka (місце орієнтовне)",
+     "rows": []
+    },
+    "cam3": {
+     "n": "Камера: нижня станція",
+     "k": "Камера наживо",
+     "w": "Біля нижньої станції канатної дороги (місце орієнтовне)",
+     "rows": []
+    }
+   }
+  },
+  "en": {
+   "sub": "Ustroń · Silesian Beskids",
+   "where": "Czantoria · Ustroń",
+   "tix": "Tickets",
+   "stKasa": "Tickets →",
+   "nightL": "In the evening pistes 1, Faturka and Solisko are floodlit · evening skiing Thu–Sun 17:30–20:30",
+   "stNote": "Piste and lift status and opening hours: the status widget on czantoria.net (read 18 Dec 2026). Weather: Open-Meteo forecast for the altitude of the base and top stations (a model, not a measurement on the slope).",
+   "priceT": "Ski passes · winter 2026/2027 (ticket office)",
+   "normal": "adult",
+   "reduced": "reduced",
+   "buy": "Buy tickets online",
+   "prices": [
+    [
+     "2-hour pass",
+     130,
+     120
+    ],
+    [
+     "3-hour evening pass (17:30–20:30)",
+     110,
+     100
+    ],
+    [
+     "Day pass (8:00–15:00)",
+     170,
+     160
+    ],
+    [
+     "4-hour flexible pass",
+     150,
+     0
+    ],
+    [
+     "Solisko + Lisia Polana · 1 h",
+     40,
+     0
+    ],
+    [
+     "Ride card · 10 rides",
+     145,
+     0
+    ],
+    [
+     "Family 2+2 · day",
+     600,
+     0
+    ],
+    [
+     "Chairlift one way (sightseeing)",
+     38,
+     34
+    ],
+    [
+     "Chairlift up and down (sightseeing)",
+     48,
+     42
+    ]
+   ],
+   "priceNote": "Reduced: children aged 4–16. Children under 4 free. Cheaper online: 2 h 110 zł, evening 98 zł, day 150 zł. Super Senior 70+: 80 zł (3 h, daytime). Solisko + Lisia Polana 2 h: 80 zł. Family 2+1 440 zł, 2+3 750 zł. Ride cards: 50 rides 650 zł, 1 ride 37 zł; 1 ride = the chairlift, or 2 × Faturka, or 3 × Solisko. Bike on the chairlift 40 zł. Card deposit 10 zł. Passes do not work 15:00–17:30.",
+   "src": "Terrain and forest: GUGiK, digital terrain and surface models (1 m grid) and orthophoto. Pistes, lifts, buildings and roads: © OpenStreetMap contributors (ODbL); the Solisko piste drawn after the station’s map. Piste and lift lengths, capacity, hours, prices, phone numbers and cameras: czantoria.net and the station’s status widget. Weather: Open-Meteo. Drop and gradients computed from the terrain model. Ticket office, camera and service positions are approximate. Demo version.",
+   "poi": {
+    "kasa": {
+     "n": "A · Chairlift base station",
+     "k": "Ticket offices · ski passes · chairlift tickets",
+     "w": "ul. 3 Maja 130, Ustroń Polana — start of the chairlift",
+     "rows": [
+      [
+       "Chairlift (Mon–Wed, Fri)",
+       "8:00–15:30"
+      ],
+      [
+       "Chairlift (Thu)",
+       "8:30–15:30"
+      ],
+      [
+       "Chairlift (Sat–Sun)",
+       "8:00–18:30"
+      ],
+      [
+       "Evening skiing",
+       "Thu–Sun 17:30–20:30"
+      ],
+      [
+       "Phone",
+       "+48 33 854 35 50",
+       "+48338543550"
+      ],
+      [
+       "E-mail",
+       "info@czantoria.net"
+      ],
+      [
+       "On site",
+       "Stacja Zero café, WC, lockers"
+      ]
+     ]
+    },
+    "szkola": {
+     "n": "B · Ski Centrum Ustroń",
+     "k": "Ski school · rental · service",
+     "w": "Lisia Polana, by the Solisko lift",
+     "rows": [
+      [
+       "Rental",
+       "over 200 sets"
+      ],
+      [
+       "Test centre",
+       "Völkl, Head"
+      ],
+      [
+       "For children",
+       "ski kindergarten"
+      ],
+      [
+       "Phone",
+       "+48 533 910 216",
+       "+48533910216"
+      ]
+     ]
+    },
+    "gora": {
+     "n": "C · Top station · Polana Stokłosica",
+     "k": "Ticket office · food · first aid",
+     "w": "About 850 m a.s.l. — start of pistes 1, 2 and Faturka",
+     "rows": [
+      [
+       "On site",
+       "ticket office, first aid, WC"
+      ],
+      [
+       "GOPR (mountain rescue)",
+       "985 · 601 100 300",
+       "601100300"
+      ],
+      [
+       "Emergency",
+       "112",
+       "112"
+      ]
+     ]
+    },
+    "las": {
+     "n": "D · Czantoria Magic Forest",
+     "k": "Garden of lights · sledging hill",
+     "w": "Next to the chairlift top station",
+     "rows": [
+      [
+       "Open",
+       "6 Dec – 7 Mar, while the chairlift runs"
+      ],
+      [
+       "Entry",
+       "free"
+      ],
+      [
+       "Sledging hill",
+       "free, sliders in the shop"
+      ]
+     ]
+    },
+    "nabarana": {
+     "n": "Nabarana · mountain restaurant",
+     "k": "Restaurant",
+     "w": "Polana Stokłosica, where the 1976 bar used to stand",
+     "rows": [
+      [
+       "Opening",
+       "December 2026"
+      ]
+     ]
+    },
+    "lisia": {
+     "n": "Lisia Polana",
+     "k": "For children and beginners",
+     "w": "Next to the Solisko lift: magic carpet and platter lift",
+     "rows": [
+      [
+       "Solisko + Lisia Polana ticket",
+       "40 zł / 1 h · 80 zł / 2 h"
+      ]
+     ]
+    },
+    "p1": {
+     "n": "Car park at the base station",
+     "k": "Parking · paid, unattended",
+     "w": "North side of the chairlift base station",
+     "rows": [
+      [
+       "Car",
+       "20 zł"
+      ],
+      [
+       "Motorbike · minibus · coach",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Payment",
+       "pay station or app (QR code)"
+      ]
+     ]
+    },
+    "p2": {
+     "n": "Car park by the chairlift",
+     "k": "Parking · paid, unattended",
+     "w": "Between the base station and the railway station",
+     "rows": [
+      [
+       "Car",
+       "20 zł"
+      ],
+      [
+       "Motorbike · minibus · coach",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Payment",
+       "pay station or app (QR code)"
+      ]
+     ]
+    },
+    "p3": {
+     "n": "Car park by the railway station",
+     "k": "Parking · paid, unattended",
+     "w": "By Ustroń Polana railway station",
+     "rows": [
+      [
+       "Car",
+       "20 zł"
+      ],
+      [
+       "Motorbike · minibus · coach",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Payment",
+       "pay station or app (QR code)"
+      ]
+     ]
+    },
+    "pkp": {
+     "n": "Ustroń Polana railway station",
+     "k": "Train",
+     "w": "About 5 min walk to the ticket office",
+     "rows": []
+    },
+    "pks": {
+     "n": "Bus stop",
+     "k": "Bus",
+     "w": "About 7 min walk to the ticket office",
+     "rows": []
+    },
+    "wieza": {
+     "n": "Lookout tower · Czantoria Wielka",
+     "k": "Viewpoint · separate ticket",
+     "w": "995 m a.s.l. — about 30 min on foot from the top station",
+     "rows": []
+    },
+    "cam1": {
+     "n": "Camera: top station",
+     "k": "Live camera",
+     "w": "Polana Stokłosica, above piste 1 (approximate)",
+     "rows": []
+    },
+    "cam2": {
+     "n": "Camera: Faturka",
+     "k": "Live camera",
+     "w": "Faturka lift top station (approximate)",
+     "rows": []
+    },
+    "cam3": {
+     "n": "Camera: base station",
+     "k": "Live camera",
+     "w": "At the chairlift base station (approximate)",
+     "rows": []
+    }
+   }
+  },
+  "de": {
+   "sub": "Ustroń · Schlesische Beskiden",
+   "where": "Czantoria · Ustroń",
+   "tix": "Tickets",
+   "stKasa": "Kasse →",
+   "nightL": "Abends sind die Pisten 1, Faturka und Solisko beleuchtet · Abendskilauf Do–So 17:30–20:30",
+   "stNote": "Pisten- und Liftstatus, Öffnungszeiten: Status-Widget auf czantoria.net (Stand 18.12.2026). Wetter: Open-Meteo-Vorhersage für die Höhe der Tal- und Bergstation (ein Modell, keine Messung am Hang).",
+   "priceT": "Skipässe · Preise Winter 2026/2027 (Kasse)",
+   "normal": "Normal",
+   "reduced": "Ermäßigt",
+   "buy": "Tickets online kaufen",
+   "prices": [
+    [
+     "2-Stunden-Karte",
+     130,
+     120
+    ],
+    [
+     "3-Stunden-Abendkarte (17:30–20:30)",
+     110,
+     100
+    ],
+    [
+     "Tageskarte (8:00–15:00)",
+     170,
+     160
+    ],
+    [
+     "4-Stunden-Karte, flexibel",
+     150,
+     0
+    ],
+    [
+     "Solisko + Lisia Polana · 1 Std.",
+     40,
+     0
+    ],
+    [
+     "Punktekarte · 10 Fahrten",
+     145,
+     0
+    ],
+    [
+     "Familie 2+2 · Tag",
+     600,
+     0
+    ],
+    [
+     "Sesselbahn einfach (Touristen)",
+     38,
+     34
+    ],
+    [
+     "Sesselbahn Berg- und Talfahrt (Touristen)",
+     48,
+     42
+    ]
+   ],
+   "priceNote": "Ermäßigt: Kinder von 4 bis 16 Jahren. Kinder unter 4 frei. Online günstiger: 2 Std. 110 zł, Abend 98 zł, Tag 150 zł. Super Senior 70+: 80 zł (3 Std. tagsüber). Solisko + Lisia Polana 2 Std.: 80 zł. Familie 2+1 440 zł, 2+3 750 zł. Fahrtenkarten: 50 Fahrten 650 zł, 1 Fahrt 37 zł; 1 Fahrt = Sesselbahn oder 2 × Faturka oder 3 × Solisko. Fahrrad auf der Sesselbahn 40 zł. Kartenpfand 10 zł. Skipässe gelten nicht von 15:00 bis 17:30.",
+   "src": "Gelände und Wald: GUGiK, digitale Gelände- und Oberflächenmodelle (1-m-Raster) und Orthofoto. Pisten, Lifte, Gebäude und Straßen: © OpenStreetMap contributors (ODbL); Piste Solisko nach dem Pistenplan der Station gezeichnet. Pisten- und Liftlängen, Förderleistung, Zeiten, Preise, Telefonnummern und Kameras: czantoria.net und das Status-Widget der Station. Wetter: Open-Meteo. Höhenunterschiede und Gefälle aus dem Geländemodell berechnet. Lage von Kassen, Kameras und Services ungefähr. Demoversion.",
+   "poi": {
+    "kasa": {
+     "n": "A · Talstation der Sesselbahn",
+     "k": "Kassen · Skipässe · Bahntickets",
+     "w": "ul. 3 Maja 130, Ustroń Polana — Start der Sesselbahn",
+     "rows": [
+      [
+       "Sesselbahn (Mo–Mi, Fr)",
+       "8:00–15:30"
+      ],
+      [
+       "Sesselbahn (Do)",
+       "8:30–15:30"
+      ],
+      [
+       "Sesselbahn (Sa–So)",
+       "8:00–18:30"
+      ],
+      [
+       "Abendskilauf",
+       "Do–So 17:30–20:30"
+      ],
+      [
+       "Telefon",
+       "+48 33 854 35 50",
+       "+48338543550"
+      ],
+      [
+       "E-Mail",
+       "info@czantoria.net"
+      ],
+      [
+       "Vor Ort",
+       "Café Stacja Zero, WC, Schließfächer"
+      ]
+     ]
+    },
+    "szkola": {
+     "n": "B · Ski Centrum Ustroń",
+     "k": "Skischule · Verleih · Service",
+     "w": "Lisia Polana, am Lift Solisko",
+     "rows": [
+      [
+       "Verleih",
+       "über 200 Sets"
+      ],
+      [
+       "Testcenter",
+       "Völkl, Head"
+      ],
+      [
+       "Für Kinder",
+       "Skikindergarten"
+      ],
+      [
+       "Telefon",
+       "+48 533 910 216",
+       "+48533910216"
+      ]
+     ]
+    },
+    "gora": {
+     "n": "C · Bergstation · Polana Stokłosica",
+     "k": "Kasse · Gastronomie · Erste Hilfe",
+     "w": "Etwa 850 m ü. M. — Start der Pisten 1, 2 und Faturka",
+     "rows": [
+      [
+       "Vor Ort",
+       "Kasse, Erste Hilfe, WC"
+      ],
+      [
+       "GOPR (Bergwacht)",
+       "985 · 601 100 300",
+       "601100300"
+      ],
+      [
+       "Notruf",
+       "112",
+       "112"
+      ]
+     ]
+    },
+    "las": {
+     "n": "D · Zauberwald Czantoria",
+     "k": "Lichtergarten · Rodelhügel",
+     "w": "An der Bergstation der Sesselbahn",
+     "rows": [
+      [
+       "Geöffnet",
+       "6.12.–7.03., während die Bahn fährt"
+      ],
+      [
+       "Eintritt",
+       "frei"
+      ],
+      [
+       "Rodelhügel",
+       "frei, Rutscher im Laden"
+      ]
+     ]
+    },
+    "nabarana": {
+     "n": "Nabarana · Bergrestaurant",
+     "k": "Restaurant",
+     "w": "Polana Stokłosica, anstelle der Bar von 1976",
+     "rows": [
+      [
+       "Eröffnung",
+       "Dezember 2026"
+      ]
+     ]
+    },
+    "lisia": {
+     "n": "Lisia Polana",
+     "k": "Für Kinder und Anfänger",
+     "w": "Neben dem Lift Solisko: Förderband und Tellerlift",
+     "rows": [
+      [
+       "Ticket Solisko + Lisia Polana",
+       "40 zł / 1 Std. · 80 zł / 2 Std."
+      ]
+     ]
+    },
+    "p1": {
+     "n": "Parkplatz an der Talstation",
+     "k": "Parkplatz · gebührenpflichtig, unbewacht",
+     "w": "Nördlich der Talstation der Sesselbahn",
+     "rows": [
+      [
+       "Pkw",
+       "20 zł"
+      ],
+      [
+       "Motorrad · Kleinbus · Reisebus",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Bezahlung",
+       "Parkautomat oder App (QR-Code)"
+      ]
+     ]
+    },
+    "p2": {
+     "n": "Parkplatz an der Bahn",
+     "k": "Parkplatz · gebührenpflichtig, unbewacht",
+     "w": "Zwischen Talstation und Bahnhof",
+     "rows": [
+      [
+       "Pkw",
+       "20 zł"
+      ],
+      [
+       "Motorrad · Kleinbus · Reisebus",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Bezahlung",
+       "Parkautomat oder App (QR-Code)"
+      ]
+     ]
+    },
+    "p3": {
+     "n": "Parkplatz am Bahnhof",
+     "k": "Parkplatz · gebührenpflichtig, unbewacht",
+     "w": "Am Bahnhof Ustroń Polana",
+     "rows": [
+      [
+       "Pkw",
+       "20 zł"
+      ],
+      [
+       "Motorrad · Kleinbus · Reisebus",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Bezahlung",
+       "Parkautomat oder App (QR-Code)"
+      ]
+     ]
+    },
+    "pkp": {
+     "n": "Bahnhof Ustroń Polana",
+     "k": "Zug",
+     "w": "Etwa 5 Min. zu Fuß zur Kasse",
+     "rows": []
+    },
+    "pks": {
+     "n": "Bushaltestelle",
+     "k": "Bus",
+     "w": "Etwa 7 Min. zu Fuß zur Kasse",
+     "rows": []
+    },
+    "wieza": {
+     "n": "Aussichtsturm · Czantoria Wielka",
+     "k": "Aussichtspunkt · eigenes Ticket",
+     "w": "995 m ü. M. — etwa 30 Min. zu Fuß von der Bergstation",
+     "rows": []
+    },
+    "cam1": {
+     "n": "Kamera: Bergstation",
+     "k": "Live-Kamera",
+     "w": "Polana Stokłosica, über Piste 1 (ungefähr)",
+     "rows": []
+    },
+    "cam2": {
+     "n": "Kamera: Faturka",
+     "k": "Live-Kamera",
+     "w": "Bergstation des Lifts Faturka (ungefähr)",
+     "rows": []
+    },
+    "cam3": {
+     "n": "Kamera: Talstation",
+     "k": "Live-Kamera",
+     "w": "An der Talstation der Sesselbahn (ungefähr)",
+     "rows": []
+    }
+   }
+  },
+  "cs": {
+   "sub": "Ustroň · Slezské Beskydy",
+   "where": "Czantoria · Ustroň",
+   "tix": "Jízdenky",
+   "stKasa": "Pokladna →",
+   "nightL": "Večer jsou osvětlené sjezdovky 1, Faturka a Solisko · večerní lyžování čt–ne 17:30–20:30",
+   "stNote": "Stav sjezdovek, vleků a provozní doba: widget stavu na webu czantoria.net (stav 18. 12. 2026). Počasí: předpověď Open-Meteo pro výšku dolní a horní stanice (model, ne měření na svahu).",
+   "priceT": "Skipasy · ceník zima 2026/2027 (pokladna)",
+   "normal": "základní",
+   "reduced": "zlevněný",
+   "buy": "Koupit jízdenku online",
+   "prices": [
+    [
+     "Skipas na 2 hodiny",
+     130,
+     120
+    ],
+    [
+     "Večerní na 3 hodiny (17:30–20:30)",
+     110,
+     100
+    ],
+    [
+     "Celodenní (8:00–15:00)",
+     170,
+     160
+    ],
+    [
+     "Flexibilní na 4 hodiny",
+     150,
+     0
+    ],
+    [
+     "Solisko + Lisia Polana · 1 h",
+     40,
+     0
+    ],
+    [
+     "Jízdy · 10 jízd",
+     145,
+     0
+    ],
+    [
+     "Rodinný 2+2 · denní",
+     600,
+     0
+    ],
+    [
+     "Lanovka jedním směrem (turistická)",
+     38,
+     34
+    ],
+    [
+     "Lanovka nahoru i dolů (turistická)",
+     48,
+     42
+    ]
+   ],
+   "priceNote": "Zlevněný: děti 4–16 let. Děti do 4 let zdarma. Online levněji: 2 h 110 zł, večerní 98 zł, celodenní 150 zł. Super Senior 70+: 80 zł (3 h přes den). Solisko + Lisia Polana na 2 h: 80 zł. Rodinné 2+1 440 zł, 2+3 750 zł. Jízdy: 50 jízd 650 zł, 1 jízda 37 zł; 1 jízda = lanovka, nebo 2 × Faturka, nebo 3 × Solisko. Kolo na lanovku 40 zł. Záloha na kartu 10 zł. Skipasy neplatí 15:00–17:30.",
+   "src": "Terén a les: GUGiK, digitální model terénu a povrchu (mřížka 1 m) a ortofoto. Sjezdovky, vleky, budovy a silnice: © OpenStreetMap contributors (ODbL); sjezdovka Solisko dokreslena podle mapy střediska. Délky sjezdovek a vleků, kapacita, provozní doba, ceny, telefony a kamery: czantoria.net a widget stavu střediska. Počasí: Open-Meteo. Převýšení a sklony spočítány z modelu terénu. Polohy pokladen, kamer a služeb jsou orientační. Ukázková verze.",
+   "poi": {
+    "kasa": {
+     "n": "A · Dolní stanice lanovky",
+     "k": "Pokladny · skipasy · jízdenky na lanovku",
+     "w": "ul. 3 Maja 130, Ustroń Polana — start lanovky",
+     "rows": [
+      [
+       "Lanovka (po–st, pá)",
+       "8:00–15:30"
+      ],
+      [
+       "Lanovka (čt)",
+       "8:30–15:30"
+      ],
+      [
+       "Lanovka (so–ne)",
+       "8:00–18:30"
+      ],
+      [
+       "Večerní lyžování",
+       "čt–ne 17:30–20:30"
+      ],
+      [
+       "Telefon",
+       "+48 33 854 35 50",
+       "+48338543550"
+      ],
+      [
+       "E-mail",
+       "info@czantoria.net"
+      ],
+      [
+       "Na místě",
+       "kavárna Stacja Zero, WC, skříňky"
+      ]
+     ]
+    },
+    "szkola": {
+     "n": "B · Ski Centrum Ustroń",
+     "k": "Lyžařská škola · půjčovna · servis",
+     "w": "Lisia Polana, u vleku Solisko",
+     "rows": [
+      [
+       "Půjčovna",
+       "přes 200 kompletů"
+      ],
+      [
+       "Testovací centrum",
+       "Völkl, Head"
+      ],
+      [
+       "Pro děti",
+       "lyžařská školka"
+      ],
+      [
+       "Telefon",
+       "+48 533 910 216",
+       "+48533910216"
+      ]
+     ]
+    },
+    "gora": {
+     "n": "C · Horní stanice · Polana Stokłosica",
+     "k": "Pokladna · občerstvení · první pomoc",
+     "w": "Asi 850 m n. m. — start sjezdovek 1, 2 a Faturka",
+     "rows": [
+      [
+       "Na místě",
+       "pokladna, první pomoc, WC"
+      ],
+      [
+       "GOPR (horská služba)",
+       "985 · 601 100 300",
+       "601100300"
+      ],
+      [
+       "Tísňová linka",
+       "112",
+       "112"
+      ]
+     ]
+    },
+    "las": {
+     "n": "D · Kouzelný les Czantorie",
+     "k": "Zahrada světel · sáňkařský kopec",
+     "w": "U horní stanice lanovky",
+     "rows": [
+      [
+       "Otevřeno",
+       "6. 12. – 7. 3., během provozu lanovky"
+      ],
+      [
+       "Vstup",
+       "zdarma"
+      ],
+      [
+       "Sáňkařský kopec",
+       "zdarma, kluzáky v obchůdku"
+      ]
+     ]
+    },
+    "nabarana": {
+     "n": "Nabarana · horská restaurace",
+     "k": "Restaurace",
+     "w": "Polana Stokłosica, na místě bývalého baru z roku 1976",
+     "rows": [
+      [
+       "Otevření",
+       "prosinec 2026"
+      ]
+     ]
+    },
+    "lisia": {
+     "n": "Lisia Polana",
+     "k": "Pro děti a začátečníky",
+     "w": "Vedle vleku Solisko: pás a talířový vlek",
+     "rows": [
+      [
+       "Jízdenka Solisko + Lisia Polana",
+       "40 zł / 1 h · 80 zł / 2 h"
+      ]
+     ]
+    },
+    "p1": {
+     "n": "Parkoviště u dolní stanice",
+     "k": "Parkoviště · placené, nehlídané",
+     "w": "Severně od dolní stanice lanovky",
+     "rows": [
+      [
+       "Osobní auto",
+       "20 zł"
+      ],
+      [
+       "Motorka · minibus · autobus",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Platba",
+       "parkovací automat nebo aplikace (QR kód)"
+      ]
+     ]
+    },
+    "p2": {
+     "n": "Parkoviště u lanovky",
+     "k": "Parkoviště · placené, nehlídané",
+     "w": "Mezi dolní stanicí a nádražím",
+     "rows": [
+      [
+       "Osobní auto",
+       "20 zł"
+      ],
+      [
+       "Motorka · minibus · autobus",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Platba",
+       "parkovací automat nebo aplikace (QR kód)"
+      ]
+     ]
+    },
+    "p3": {
+     "n": "Parkoviště u nádraží",
+     "k": "Parkoviště · placené, nehlídané",
+     "w": "U nádraží Ustroń Polana",
+     "rows": [
+      [
+       "Osobní auto",
+       "20 zł"
+      ],
+      [
+       "Motorka · minibus · autobus",
+       "10 · 28 · 35 zł"
+      ],
+      [
+       "Platba",
+       "parkovací automat nebo aplikace (QR kód)"
+      ]
+     ]
+    },
+    "pkp": {
+     "n": "Nádraží Ustroń Polana",
+     "k": "Vlak",
+     "w": "Asi 5 min pěšky k pokladně",
+     "rows": []
+    },
+    "pks": {
+     "n": "Autobusová zastávka",
+     "k": "Autobus",
+     "w": "Asi 7 min pěšky k pokladně",
+     "rows": []
+    },
+    "wieza": {
+     "n": "Rozhledna · Velká Čantoryje",
+     "k": "Vyhlídka · vlastní vstupné",
+     "w": "995 m n. m. — asi 30 min pěšky od horní stanice",
+     "rows": []
+    },
+    "cam1": {
+     "n": "Kamera: horní stanice",
+     "k": "Živá kamera",
+     "w": "Polana Stokłosica, nad sjezdovkou 1 (orientačně)",
+     "rows": []
+    },
+    "cam2": {
+     "n": "Kamera: Faturka",
+     "k": "Živá kamera",
+     "w": "Horní stanice vleku Faturka (orientačně)",
+     "rows": []
+    },
+    "cam3": {
+     "n": "Kamera: dolní stanice",
+     "k": "Živá kamera",
+     "w": "U dolní stanice lanovky (orientačně)",
+     "rows": []
+    }
+   }
+  }
+ }
+}
